@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="144" viewBox="0 0 720 144" role="img" aria-labelledby="title desc">
+  <title id="title">PUCHA|DEV</title>
+  <desc id="desc">PUCHA|DEV wordmark in near-black and signal red, with the tagline Intelligence. Architecture. Security.</desc>
+  <g transform="translate(18 18)">
+    <path d="M8 104V8h43c30 0 47 16 47 43S81 94 51 94H31v10H8Zm23-31h19c17 0 25-7 25-22s-8-22-25-22H31v44Z" fill="#0A0A0D"/>
+    <path d="M8 8h9v96H8z" fill="#FF1B2D"/>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="750">
+    <text x="142" y="87" font-size="62" letter-spacing="-2.1" fill="#0A0A0D">PUCHA</text>
+    <text x="346" y="87" font-size="62" letter-spacing="-2.1" fill="#FF1B2D">|DEV</text>
+  </g>
+  <text x="145" y="116" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="3.2" fill="#626873">INTELLIGENCE. ARCHITECTURE. SECURITY.</text>
+  <path d="M145 128H475" stroke="#D9DCE1" stroke-width="1"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">PUCHA|DEV mark</title>
+  <desc id="desc">Geometric P monogram in white and signal red on a near-black rounded square.</desc>
+  <rect x="12" y="12" width="488" height="488" rx="76" fill="#0A0A0D"/>
+  <rect x="28" y="28" width="456" height="456" rx="62" fill="none" stroke="#30333B" stroke-width="3"/>
+  <path d="M154 370V137h111c82 0 128 43 128 116S347 369 265 369h-54v1h-57Zm57-56h52c49 0 73-20 73-61s-24-61-73-61h-52v122Z" fill="#F4F4F5"/>
+  <path d="M154 137h20v233h-20z" fill="#FF1B2D"/>
+  <path d="M154 405h204" stroke="#FF1B2D" stroke-width="8" stroke-linecap="round"/>
+</svg>
